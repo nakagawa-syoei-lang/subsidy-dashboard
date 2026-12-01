@@ -1,8 +1,21 @@
 {
-  "updated": "2026年11月30日 04:36",
-  "count": 157,
-  "total": 170,
+  "updated": "2026年12月01日 12:25",
+  "count": 158,
+  "total": 171,
   "items": [
+    {
+      "id": "593180152b77737d",
+      "title": "東京都医療機関等物価高騰緊急対策支援金（令和８年度延長分）",
+      "org": "東京都保健医療局",
+      "pref": "東京都",
+      "amount": "",
+      "deadline": "",
+      "target": "",
+      "category": "物価・光熱費対策",
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/iryo-bukka5",
+      "source": "自治体",
+      "date": "2026-12-01"
+    },
     {
       "id": "1e594bbc4b5cdfae",
       "title": "東京都医療機関等物価高騰緊急対策支援金（令和８年度）",
