@@ -1,7 +1,7 @@
 {
-  "updated": "2026年12月01日 12:25",
+  "updated": "2026年12月02日 18:39",
   "count": 158,
-  "total": 171,
+  "total": 170,
   "items": [
     {
       "id": "593180152b77737d",
@@ -2241,20 +2241,6 @@
       "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/clinic_digital_suishin.html",
       "source": "自治体",
       "date": "2026-09-13"
-    },
-    {
-      "id": "8745278989ae7b5d",
-      "title": "東京都雇用・就業分野における女性の活躍を推進する条例に係る指針",
-      "org": "東京都産業労働局",
-      "pref": "東京都",
-      "amount": "",
-      "deadline": "令和8年6月1日締切",
-      "target": "",
-      "category": "雇用・人材",
-      "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/basic/sangyo/joseikatsuyakujourei_shishin",
-      "source": "自治体",
-      "date": "2026-09-02",
-      "start_date": "2026-06-01"
     }
   ]
 }
