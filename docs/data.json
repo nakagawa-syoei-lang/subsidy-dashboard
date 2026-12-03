@@ -1,8 +1,36 @@
 {
-  "updated": "2026年12月02日 18:39",
-  "count": 158,
-  "total": 170,
+  "updated": "2026年12月03日 22:22",
+  "count": 159,
+  "total": 172,
   "items": [
+    {
+      "id": "8745278989ae7b5d",
+      "title": "東京都雇用・就業分野における女性の活躍を推進する条例に係る指針",
+      "org": "東京都産業労働局",
+      "pref": "東京都",
+      "amount": "",
+      "deadline": "令和8年9月25日締切",
+      "target": "",
+      "category": "雇用・人材",
+      "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/basic/sangyo/joseikatsuyakujourei_shishin",
+      "source": "自治体",
+      "date": "2026-12-03",
+      "start_date": "2026-09-25"
+    },
+    {
+      "id": "f3a6aec13c0dc7b0",
+      "title": "脱炭素燃料活用における事業化促進支援事業",
+      "org": "東京都産業労働局",
+      "pref": "東京都",
+      "amount": "",
+      "deadline": "令和8年12月3日締切",
+      "target": "",
+      "category": "省エネ・環境",
+      "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/energy/menu/tokyo_efuel_promotion",
+      "source": "自治体",
+      "date": "2026-12-03",
+      "start_date": "2026-12-03"
+    },
     {
       "id": "593180152b77737d",
       "title": "東京都医療機関等物価高騰緊急対策支援金（令和８年度延長分）",
