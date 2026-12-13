@@ -1,7 +1,7 @@
 {
-  "updated": "2026年12月12日 12:33",
+  "updated": "2026年12月13日 10:22",
   "count": 159,
-  "total": 172,
+  "total": 170,
   "items": [
     {
       "id": "8745278989ae7b5d",
@@ -2243,32 +2243,6 @@
       "source": "自治体",
       "date": "2026-09-16",
       "start_date": "2026-07-15"
-    },
-    {
-      "id": "efccaf445e1de7b1",
-      "title": "医療機関におけるＡＩ技術活用促進事業の活用事例",
-      "org": "東京都保健医療局",
-      "pref": "東京都",
-      "amount": "",
-      "deadline": "",
-      "target": "",
-      "category": "研究開発",
-      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/ai_katuyou",
-      "source": "自治体",
-      "date": "2026-09-13"
-    },
-    {
-      "id": "ec7f93f0a4718225",
-      "title": "診療所診療情報デジタル推進事業",
-      "org": "東京都保健医療局",
-      "pref": "東京都",
-      "amount": "",
-      "deadline": "",
-      "target": "",
-      "category": "IT・デジタル",
-      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/clinic_digital_suishin.html",
-      "source": "自治体",
-      "date": "2026-09-13"
     }
   ]
 }
