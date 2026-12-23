@@ -1,7 +1,7 @@
 {
-  "updated": "2026年12月22日 04:28",
+  "updated": "2026年12月23日 03:44",
   "count": 158,
-  "total": 228,
+  "total": 227,
   "items": [
     {
       "id": "c8b2ca8fedad1304",
@@ -3009,19 +3009,6 @@
       "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/chuto-kinkyu/index.html",
       "source": "自治体",
       "date": "2026-09-27"
-    },
-    {
-      "id": "6d99a2becd56067b",
-      "title": "物価高騰の影響を受ける特別高圧受電病院の電気代に対する支援について",
-      "org": "神奈川県医療政策",
-      "pref": "神奈川県",
-      "amount": "",
-      "deadline": "",
-      "target": "",
-      "category": "物価・光熱費対策",
-      "url": "https://www.pref.kanagawa.jp/docs/t3u/bukkakoutou2025/r8_6_hosei_bukka_tokubetukouatsu.html",
-      "source": "自治体",
-      "date": "2026-09-23"
     }
   ]
 }
