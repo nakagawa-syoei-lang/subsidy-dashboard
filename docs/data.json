@@ -1,8 +1,22 @@
 {
-  "updated": "2026年12月25日 03:30",
-  "count": 158,
-  "total": 228,
+  "updated": "2026年12月26日 03:29",
+  "count": 159,
+  "total": 229,
   "items": [
+    {
+      "id": "c2e02097a003a7db",
+      "title": "ＧＸ関連産業創出へ向けた早期社会実装化支援事業",
+      "org": "東京都産業労働局",
+      "pref": "東京都",
+      "amount": "",
+      "deadline": "令和8年9月17日締切",
+      "target": "",
+      "category": "補助金・助成金（一般）",
+      "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/energy/menu/gx",
+      "source": "自治体",
+      "date": "2026-12-26",
+      "start_date": "2026-09-17"
+    },
     {
       "id": "6d99a2becd56067b",
       "title": "物価高騰の影響を受ける特別高圧受電病院の電気代に対する支援について",
