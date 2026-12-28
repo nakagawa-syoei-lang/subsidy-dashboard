@@ -1,8 +1,21 @@
 {
-  "updated": "2026年12月27日 02:57",
+  "updated": "2026年12月28日 03:30",
   "count": 159,
-  "total": 224,
+  "total": 225,
   "items": [
+    {
+      "id": "0f30c92f25f97d57",
+      "title": "医療・介護等支援パッケージ（医療分野）（厚生労働省令和７年度補正予算）",
+      "org": "東京都保健医療局",
+      "pref": "東京都",
+      "amount": "",
+      "deadline": "",
+      "target": "",
+      "category": "雇用・人材",
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/r7shien_package",
+      "source": "自治体",
+      "date": "2026-12-28"
+    },
     {
       "id": "c2e02097a003a7db",
       "title": "ＧＸ関連産業創出へ向けた早期社会実装化支援事業",
